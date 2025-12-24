@@ -1,0 +1,63 @@
+/* Import Google Fonts: Montserrat and Outfit */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap');
+
+/* Import Tailwind CSS */
+@import "tailwindcss";
+
+/* Load Tailwind configuration file */
+@config "../tailwind.config.js";
+
+
+/* Apply Outfit font to all elements */
+* {
+  font-family: Outfit;
+}
+
+/* Base layer styles */
+@layer base{
+   /* Enable smooth scrolling for the whole page */
+   html {
+   scroll-behavior: smooth;
+   }
+}
+
+/* Hide scrollbar in webkit browsers (Chrome, Edge, Safari) */
+::-webkit-scrollbar{
+  display: none;
+}
+
+/* Default style for rich text content */
+.rich-text { font-size: 15px; color: #7A7B7D; }
+
+/* Add space below paragraphs */
+.rich-text p { margin-bottom: 16px; }
+
+/* Style for heading level 1 */
+.rich-text h1 { font-size: 36px; font-weight: 800; color: #252525; margin: 32px 0; }
+
+/* Style for heading level 2 */
+.rich-text h2 { font-size: 22px; font-weight: 700; color: #252525; margin: 24px 0; }
+
+/* Style for heading level 3 */
+.rich-text h3 { font-size: 18px; font-weight: 600; color: #333333; margin: 20px 0; }
+
+/* Style for heading level 4 */
+.rich-text h4 { font-size: 16px; font-weight: 500; color: #444444; margin: 16px 0; }
+
+/* Style for heading level 5 */
+.rich-text h5 { font-size: 14px; font-weight: 400; color: #555555; margin: 12px 0; }
+
+/* Style for heading level 6 */
+.rich-text h6 { font-size: 12px; font-weight: 400; color: #666666; margin: 8px 0; }
+
+/* Make strong text bold */
+.rich-text strong { font-weight: 700; }
+
+/* Style ordered list */
+.rich-text ol { margin-left: 30px; list-style-type: decimal; }
+
+/* Style unordered list */
+.rich-text ul { margin-left: 30px; list-style-type: disc; }
+
+/* Add space between list items */
+.rich-text li { margin-bottom: 8px; }
