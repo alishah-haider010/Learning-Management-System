@@ -5,7 +5,7 @@ const courseQuizzes = {
   "605c72efb3f1c2b1f8e4e1a1": [
     {
       // Question text
-      question: "What does 'let' do in JavaScript?",
+      question: " 1. What does 'let' do in JavaScript?",
 
       // Multiple choice options
       options: [
@@ -16,25 +16,25 @@ const courseQuizzes = {
       ],
 
       // Correct answer
-      answer: "Declares a variable",
+      answer: " 2. Declares a variable",
     },
     {
-      question: "Which is a JavaScript data type?",
+      question: " 3. Which is a JavaScript data type?",
       options: ["Float", "Boolean", "Decimal", "Character"],
       answer: "Boolean",
     },
     {
-      question: "Which symbol is used for comments in JavaScript?",
+      question: " 4. Which symbol is used for comments in JavaScript?",
       options: ["//", "#", "<!-- -->", "/* */"],
       answer: "//",
     },
     {
-      question: "What does '===' operator check in JavaScript?",
+      question: " 5. What does '===' operator check in JavaScript?",
       options: ["Value only", "Type only", "Value and Type", "None"],
       answer: "Value and Type",
     },
     {
-      question: "Which method converts JSON string to object?",
+      question: " 6. Which method converts JSON string to object?",
       options: [
         "JSON.parse()",
         "JSON.stringify()",
@@ -48,7 +48,7 @@ const courseQuizzes = {
   // Advanced Python Programming course quizzes
   "675ac1512100b91a6d9b8b24": [
     {
-      question: "What is a Python list?",
+      question: " 1. What is a Python list?",
       options: [
         "Immutable sequence",
         "Mutable collection",
@@ -58,17 +58,17 @@ const courseQuizzes = {
       answer: "Mutable collection",
     },
     {
-      question: "Which keyword defines a function in Python?",
+      question: " 2. Which keyword defines a function in Python?",
       options: ["func", "define", "def", "function"],
       answer: "def",
     },
     {
-      question: "Which data type is immutable in Python?",
+      question: " 3. Which data type is immutable in Python?",
       options: ["List", "Dictionary", "Tuple", "Set"],
       answer: "Tuple",
     },
     {
-      question: "What does 'len()' function return?",
+      question: " 4. What does 'len()' function return?",
       options: [
         "Length of object",
         "Type of object",
@@ -78,7 +78,7 @@ const courseQuizzes = {
       answer: "Length of object",
     },
     {
-      question: "Which keyword is used for exception handling?",
+      question: " 5. Which keyword is used for exception handling?",
       options: ["catch", "try", "error", "except"],
       answer: "try",
     },
@@ -87,7 +87,7 @@ const courseQuizzes = {
   // Cybersecurity Basics course quizzes
   "605c72efb3f1c2b1f8e4e1ae": [
     {
-      question: "What does HTTPS stand for?",
+      question: " 1. What does HTTPS stand for?",
       options: [
         "HyperText Transfer Protocol Secure",
         "High Transfer Protocol System",
@@ -97,12 +97,12 @@ const courseQuizzes = {
       answer: "HyperText Transfer Protocol Secure",
     },
     {
-      question: "Which is a common cybersecurity threat?",
+      question: " 2. Which is a common cybersecurity threat?",
       options: ["Firewall", "Phishing", "Encryption", "VPN"],
       answer: "Phishing",
     },
     {
-      question: "What is the purpose of a firewall?",
+      question: " 3. What is the purpose of a firewall?",
       options: [
         "Block unauthorized access",
         "Encrypt data",
@@ -112,12 +112,12 @@ const courseQuizzes = {
       answer: "Block unauthorized access",
     },
     {
-      question: "Which attack involves overwhelming a system with traffic?",
+      question: " 4. Which attack involves overwhelming a system with traffic?",
       options: ["Phishing", "DDoS", "SQL Injection", "Malware"],
       answer: "DDoS",
     },
     {
-      question: "Which practice helps secure passwords?",
+      question: " 5. Which practice helps secure passwords?",
       options: [
         "Using strong unique passwords",
         "Writing them on paper",
@@ -131,19 +131,19 @@ const courseQuizzes = {
   // Web Development Bootcamp course quizzes
   "605c72efb3f1c2b1f8e4e1a7": [
     {
-      question: "Which language is used for styling web pages?",
+      question: " 1. Which language is used for styling web pages?",
       options: ["HTML", "CSS", "JavaScript", "Python"],
       answer: "CSS",
     },
     {
-      question: "What does HTML stand for?",
+      question: " 2. What does HTML stand for?",
       options: [
         "HyperText Markup Language",
         "HighText Machine Language",
         "HyperTool Multi Language",
         "Hyper Transfer Markup Language"
       ],
-      answer: "HyperText Markup Language",
+      answer: " 3. HyperText Markup Language",
     },
     {
       question: "Which tag is used to insert an image in HTML?",
@@ -151,12 +151,12 @@ const courseQuizzes = {
       answer: "<img>",
     },
     {
-      question: "Which property in CSS changes text color?",
+      question: " 4. Which property in CSS changes text color?",
       options: ["font-color", "color", "text-style", "background"],
       answer: "color",
     },
     {
-      question: "Which JavaScript method is used to select an element by ID?",
+      question: " 5. Which JavaScript method is used to select an element by ID?",
       options: [
         "getElementById()",
         "querySelector()",
